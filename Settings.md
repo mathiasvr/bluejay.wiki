@@ -72,3 +72,13 @@ Determines how aggressively power should be "cut off" during demagnetization.
 When enabled the effective PWM resolution is increased to 11-bit (2000 steps) by making the PWM duty cycle not constant.
 
 It is generally recommended to leave this on especially with PWM frequencies above 24kHz.
+
+Without dithering the PWM resolution depends on the chosen PWM frequency:
+
+- 24 kHz: 10-bit (1000 steps)
+- 48 kHz: 9-bit (500 steps)
+- 96 kHz: 8-bit (250 steps)
+
+Dithering varies the duty cycle across multiple PWM pulses to approximate the effect of a 11-bit resolution.
+
+For technical details see the this [application note](https://www.st.com/resource/en/application_note/dm00119042-pwm-resolution-enhancement-through-a-dithering-technique-for-stm32-advancedconfiguration-generalpurpose-and-lite-timers-stmicroelectronics.pdf) from ST.
