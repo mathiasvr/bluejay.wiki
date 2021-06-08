@@ -9,3 +9,7 @@ Release files use a naming convention similar to BLHeli: `{T}_{M}_{D}_{P}_{V}.he
 | D | `0` - `90`         | Dead time (`0` *only* for ESCs with built-in dead time) |
 | P | `24`, `48` or `96` | PWM frequency [kHz]                                     |
 | V | E.g. `v0.13`       | Bluejay version tag                                     |
+
+The files are automatically downloaded and flashed when using a configurator such as [ESC Configurator](https://esc-configurator.com/).
+
+Flashing can be done using BLHeli bootloader, [EFM8 factory bootloader](https://www.silabs.com/documents/public/application-notes/an945-efm8-factory-bootloader-user-guide.pdf), or the [C2 interface](https://www.silabs.com/documents/public/application-notes/AN127.pdf).
