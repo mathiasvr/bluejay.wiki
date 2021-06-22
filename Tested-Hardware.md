@@ -3,6 +3,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | RTF | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
 | Eachine AE65 | v0.14 | 1S | |
+| Eachine Tyro79 | v0.14 | 3S | |
 
 | AIO | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
