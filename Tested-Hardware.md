@@ -1,0 +1,11 @@
+This is a collection of all hardware that Bluejay was successfully tested on. Please feel free to add your hardware, the version of Bluejay you tested with and the cell count of your batteries.
+
+| RTF | Bluejay Version | Cells | Notes |
+|-----|-----------------|-------|-------|
+| Eachine AE65 | v0.14 | 1S | |
+
+| AIO | Bluejay Version | Cells | Notes |
+|-----|-----------------|-------|-------|
+
+| ESC | Bluejay Version | Cells | Notes |
+|-----|-----------------|-------|-------|
