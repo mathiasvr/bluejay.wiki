@@ -11,3 +11,4 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 
 | ESC | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
+| Mamba F40 | v0.14 | 6S | 48KHz causes low throttle oscillations|
