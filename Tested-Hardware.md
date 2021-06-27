@@ -14,4 +14,5 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 |-----|-----------------|-------|-------|
 | Mamba F40 | v0.14 | 6S | 48KHz causes low throttle oscillations. Can be mitigated in Betaflight with `set thrust_linear = 25`|
 | Mamba F40 | v0.12 | 4S | |
+| Mamba F40 Mini | v0.13 | 6S | |
 | Racestar RS20Ax4 | v0.13 | 2S |working|
