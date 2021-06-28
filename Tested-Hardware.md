@@ -6,6 +6,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Eachine AE65 | v0.14 | 1S | |
 | Eachine Tyro79 | v0.14 | 3S | |
 | Emax TinyhawkS/2| v0.14 | 1S-2S | |
+
 | AIO | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
 | iFlight Succex whoop edition | v0.14 | 2-3S | on Earlier versions 48Khz firmware causes yaw twitches |
