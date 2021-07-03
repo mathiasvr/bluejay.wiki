@@ -12,10 +12,13 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | iFlight Succex whoop edition | v0.14 | 2-3S | on Earlier versions 48Khz firmware causes yaw twitches |
 | JHEMCU GHF411 Pro | v0.13 | 4S, 6S |  |
 | CrazybeeX | v0.14 | 2S |  |
+| BetaFPV AIO 20A V3 | v0.13 | 2S-4S |  |
 
 | ESC | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
+| Mamba F30 Mini | v0.13 | 2S-5S |  |
 | Mamba F40 | v0.14 | 6S | 48KHz causes low throttle oscillations. Can be mitigated in Betaflight with `set thrust_linear = 25`|
 | Mamba F40 | v0.12 | 4S | |
 | Mamba F40 Mini | v0.13 | 6S | |
 | Racestar RS20Ax4 | v0.13 | 2S |working|
+| HIFIONRC 45A | v0.13 | 3S-6S |  |
