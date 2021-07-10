@@ -13,6 +13,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | JHEMCU GHF411 Pro | v0.13 | 4S, 6S |  |
 | CrazybeeX | v0.14 | 2S |  |
 | BetaFPV AIO 20A V3 | v0.13 | 2S-4S |  |
+| GEPRC F4 AIO 12A | v0.14 | 2S |  |
 
 | ESC | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
