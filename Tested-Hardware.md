@@ -11,8 +11,10 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 |-----|-----------------|-------|-------|
 | iFlight Succex whoop edition | v0.14 | 2-3S | on Earlier versions 48Khz firmware causes yaw twitches |
 | JHEMCU GHF411 Pro | v0.13 | 4S, 6S |  |
+| Jhemcu GHF405 F4 25A | v0.14 | 3S ||
 | CrazybeeX | v0.14 | 2S |  |
 | BetaFPV AIO 20A V3 | v0.13 | 2S-4S |  |
+| BETAFPV F405 2-4S AIO 20A V4 | v0.14 | 2S | |
 | GEPRC F4 AIO 12A | v0.14 | 2S |  |
 
 | ESC | Bluejay Version | Cells | Notes |
@@ -24,3 +26,6 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Racestar RS20Ax4 | v0.13 | 2S |working|
 | HIFIONRC 45A | v0.13 | 3S-6S |  |
 | iFlight SucceX-e 45A | v0.14 | 4s | pwm 48KHz, flying on a taycan, flywhoo f7 twin_g Betaflight 4.3, no tune flys beautiful. |
+| SPEDIX ES30 HV 30A | v0.14 | 6S | |
+
+
