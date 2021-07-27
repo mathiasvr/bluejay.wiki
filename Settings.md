@@ -7,7 +7,7 @@ In bidirectional mode, the center throttle is zero. Above spins motor in one dir
 
 ### Startup Melody
 
-The startup beep melody can be set using [RTTTL](https://en.wikipedia.org/wiki/Ring_Tone_Text_Transfer_Language) notation.
+The startup beep melody can be set using [RTTTL] (https://en.wikipedia.org/wiki/Ring_Tone_Text_Transfer_Language) notation.
 
 
 ### Minimum Startup Power (Boost/Kick)
