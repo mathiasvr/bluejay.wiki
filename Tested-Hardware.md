@@ -26,6 +26,6 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Racestar RS20Ax4 | v0.13 | 2S |working|
 | HIFIONRC 45A | v0.13 | 3S-6S |  |
 | iFlight SucceX-e 45A | v0.14 | 4s | pwm 48KHz, flying on a taycan, flywhoo f7 twin_g Betaflight 4.3, no tune flys beautiful. |
-| SPEDIX ES30 HV 30A | v0.14 | 6S | |
+| SPEDIX ES30 HV 30A | v0.14 | 6S | Single ESC |
 
 
