@@ -19,13 +19,14 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 
 | ESC | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
+| Aikon 30A V3.1 | v0.14 | 3S | Tested using DSHOT 600 @ 24 KHz |
+| HIFIONRC 45A | v0.13 | 3S-6S |  |
+| iFlight SucceX-e 45A | v0.14 | 4s | pwm 48KHz, flying on a taycan, flywhoo f7 twin_g Betaflight 4.3, no tune flys beautiful. |
 | Mamba F30 Mini | v0.13 | 2S-5S |  |
 | Mamba F40 | v0.14 | 6S | 48KHz causes low throttle oscillations. Can be mitigated in Betaflight with `set thrust_linear = 25`|
 | Mamba F40 | v0.12 | 4S | |
 | Mamba F40 Mini | v0.13 | 6S | |
 | Racestar RS20Ax4 | v0.13 | 2S |working|
-| HIFIONRC 45A | v0.13 | 3S-6S |  |
-| iFlight SucceX-e 45A | v0.14 | 4s | pwm 48KHz, flying on a taycan, flywhoo f7 twin_g Betaflight 4.3, no tune flys beautiful. |
 | SPEDIX ES30 HV 30A | v0.14 | 6S | Single ESC |
 
 
