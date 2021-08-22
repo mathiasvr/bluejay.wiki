@@ -19,7 +19,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 
 | ESC | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
-| Aikon 30A V3.1 | v0.14 | 3S | Tested using DSHOT 600 @ 24 KHz |
+| Aikon 30A V3.1 | v0.14 | 3S | Tested using DSHOT 600 @ 24 & 48 KHz |
 | HIFIONRC 45A | v0.13 | 3S-6S |  |
 | iFlight SucceX-e 45A | v0.14 | 4s | pwm 48KHz, flying on a taycan, flywhoo f7 twin_g Betaflight 4.3, no tune flys beautiful. |
 | Mamba F30 Mini | v0.13 | 2S-5S |  |
