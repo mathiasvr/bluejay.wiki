@@ -16,6 +16,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | BetaFPV AIO 20A V3 | v0.13 | 2S-4S |  |
 | BETAFPV F405 20A V4 | v0.14 | 2S | |
 | GEPRC F4 AIO 12A | v0.14 | 2S |  |
+| Happymodel DiamondF4 | v0.14 | 1S | |
 
 | ESC | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
