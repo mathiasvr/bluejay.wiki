@@ -11,6 +11,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 |-----|-----------------|-------|-------|
 | iFlight Succex whoop edition | v0.14 | 2-3S | on Earlier versions 48Khz firmware causes yaw twitches |
 | JHEMCU GHF411 Pro | v0.13 | 4S, 6S |  |
+| JHEMCU GHF13 AIO | v0.14 | 3S |  |
 | Jhemcu GHF405 F4 25A | v0.14 | 3S ||
 | CrazybeeX | v0.14 | 2S |  |
 | BetaFPV AIO 20A V3 | v0.13 | 2S-4S |  |
