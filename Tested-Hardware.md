@@ -16,7 +16,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | CrazybeeX | v0.14 | 2S |  |
 | BetaFPV AIO 20A V3 | v0.13 | 2S-4S |  |
 | BETAFPV F405 20A V4 | v0.14 | 2S | |
-| GEPRC F4 AIO 12A | v0.14 | 2S |  |
+| GEPRC F4 AIO 12A | v0.14 | 2S, 4S | Tested 4S with 48kHz PWM |
 | Happymodel DiamondF4 | v0.14 | 1S | |
 | BetaFPV  F4 1S 12A AIO elrs| v0.14 | 1S | startup power needs increase to at least 1100 to start 1202.5 motors |
 
