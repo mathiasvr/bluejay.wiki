@@ -7,8 +7,9 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Eachine Tyro79 | v0.14 | 3S | |
 | Emax TinyhawkS/2| v0.14 | 1S-2S | |
 | Flywoo Explorer LR4(Analog)| v0.14 | 4S | Problems with DSHOT150, DSHOT300 works |
-| NewBeeDrone AcroBee BLV3 | v0.14 | 1s | |
 | HappyModel Mobula6 | v0.14 | 1s | |
+| NewBeeDrone AcroBee BLV3 | v0.14 | 1s | |
+
 
 | AIO | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
