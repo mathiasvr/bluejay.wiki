@@ -39,5 +39,5 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Eachine 20A 4in1 ESC | v0.14 | 4S | 24kHz + Dshot600 - no issues, original ESC for Eachine Tyro79 |
 | Racestar RS20Ax4 | v0.13 | 2S |working|
 | SPEDIX ES30 HV 30A | v0.14 | 6S | Single ESC |
-
+| Flightone Bolt V1 | v0.14 | 4S | bidir ds600, 48khz |
 
