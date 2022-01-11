@@ -10,6 +10,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Flywoo Explorer LR4(Analog)| v0.14 | 4S | Problems with DSHOT150, DSHOT300 works |
 | HappyModel Mobula6 | v0.14 | 1s | |
 | NewBeeDrone AcroBee BLV3 | v0.14 | 1s | |
+| iFlight Protek35 | v0.14 | 4s |48kHz + DSHOT600 + 8kHz Gyro + 8kHz PID loop |
 
 
 | AIO | Bluejay Version | Cells | Notes |
