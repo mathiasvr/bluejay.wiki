@@ -9,7 +9,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Emax Tinyhawk II Freestyle | v0.14 | 2S | 48kHz + DSHOT300 + 4kHz Gyro + 4kHz PID Loop|
 | Flywoo Explorer LR4(Analog)| v0.14 | 4S | Problems with DSHOT150, DSHOT300 works |
 | HappyModel Mobula6 | v0.14 | 1s | |
-| HappyModel Mobula6 elrs| v0.14 | 1s | |
+| HappyModel Mobula6 ELRS| v0.14 | 1s | |
 | NewBeeDrone AcroBee BLV3 | v0.14 | 1s | |
 | iFlight Protek35 | v0.14 | 4s |48kHz + DSHOT600 + 8kHz Gyro + 8kHz PID loop |
 
