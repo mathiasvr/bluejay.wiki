@@ -27,6 +27,8 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | LANRC F722HD AIO 45A| v0.14 | 4S ||
 | GEPRC F4 AIO 12A | v0.14 | 2S, 4S | Tested 4S with 48kHz PWM |
 | Happymodel DiamondF4 | v0.14 | 1S | |
+| Happymodel Crazybee X 2.1 | v0.14 | 2S | |
+| Happymodel Crazybee F4 Pro 3.0 | v0.16 | 2S | |
 | BetaFPV  F4 1S 12A AIO elrs| v0.14 | 1S | startup power needs increase to at least 1100 to start 1202.5 motors |
 | Flywoo GOKU Versatile F4 5-IN-1 | v0.14 | 1S | Don't flash Bluejay, it renders the ESCs useless and the motors only twitch a little. Recovery works via the C2 interface. |
 | HGLRC Zeus5 AIO | v0.14 | 1-2S | Might need startup power increase on 48kHz with 1202.5 motors, but didn't test if that solves the occasional motor-hickups on start. |
