@@ -12,6 +12,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | HappyModel Mobula6 ELRS| v0.14 | 1s | |
 | NewBeeDrone AcroBee BLV3 | v0.14 | 1s | |
 | iFlight Protek35 | v0.14 | 4s |48kHz + DSHOT600 + 8kHz Gyro + 8kHz PID loop |
+| iFlight Nazgul5 V2 | v0.14 | 5s, 6s | (FPV begginer) only used the default settings. Not much of a difference, only feel smoother to me |
 
 
 | AIO | Bluejay Version | Cells | Notes |
