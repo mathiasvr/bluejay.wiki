@@ -49,6 +49,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Mamba F40 | v0.14 | 6S | 48kHz causes low throttle oscillations. Can be mitigated in Betaflight with `set thrust_linear = 25`. On 24kHz + Dshot600 - no issues |
 | Mamba F40 | v0.12 | 4S | |
 | Mamba F40 Mini | v0.13 | 6S | |
+| Mamba F40 Mini | v0.16 | 6S | 24kHz, Dshot600, Motor Timing 15° |
 | LANRC 55A 4IN1 | v0.14 | 6S | |
 | Eachine 20A 4in1 ESC | v0.14 | 4S | 24kHz + Dshot600 - no issues, original ESC for Eachine Tyro79 |
 | Racestar RS20Ax4 | v0.13 | 2S |working|
