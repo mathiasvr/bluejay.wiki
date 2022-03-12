@@ -10,7 +10,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Flywoo Explorer LR4(Analog)| v0.14 | 4S | Problems with DSHOT150, DSHOT300 works |
 | HappyModel Mobula6 | v0.14 | 1s | |
 | HappyModel Mobula6 ELRS| v0.14 | 1s | |
-| NewBeeDrone AcroBee BLV3 | v0.14 | 1s | |
+| NewBeeDrone AcroBee BLV3 | v0.14/ v0.16 | 1s | 4k pid loop, DSHOT600. |
 | iFlight Protek35 | v0.14 | 4s |48kHz + DSHOT600 + 8kHz Gyro + 8kHz PID loop |
 | iFlight Nazgul5 V2 | v0.14 | 5s, 6s | (FPV begginer) only used the default settings. Not much of a difference, only feel smoother to me |
 | iFlight Nazgul5 V2 | v0.16 | (3s for editting settings on computer, no flight done) 4s, 5s, 6s | (FPV begginer) 48kHz default settings. Motors don't get hot with a "cinematic"/cruising flight(I was only testing my new antenna combo) |
