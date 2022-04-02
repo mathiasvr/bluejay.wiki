@@ -20,6 +20,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | AIO | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
 | iFlight Succex whoop edition | v0.14 | 2-3S | on Earlier versions 48Khz firmware causes yaw twitches |
+| JHEMCU GHF420 AIO | v0.15 | 3S | Bi-directional Dshot300, 24k tail and main motors, E180 Helicopter running on Rotorflight firmware. Works great |
 | JHEMCU GHF411 Pro | v0.13 | 4S, 6S |  |
 | JHEMCU GHF13 AIO | v0.14 | 3S |  |
 | Jhemcu GHF405 F4 25A | v0.14 | 3S ||
@@ -57,4 +58,4 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Racerstar Rev35 4in1 (anniv. edition)| v0.16 | 4s | J-H-15, 24kHz, DShot 300 ok
 | SPEDIX ES30 HV 30A | v0.14 | 6S | Single ESC |
 | Flightone Bolt V1 | v0.14 | 4S | bidir ds600, 48khz. Had to flash blheli_s first - configurator wouldn't pick up ESCs. Desync on 6S, investigating |
-
+| HakRC 10x4A| v0.14 | 1S | Running on K110 helicopter on Rotorflight firmware, 48k on 10000KV 1106 main motor, 96k on 19000KV 0806 tail motor|
