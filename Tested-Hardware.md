@@ -16,6 +16,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | iFlight Nazgul5 V2 | v0.14 | 5s, 6s | (FPV begginer) only used the default settings. Not much of a difference, only feel smoother to me |
 | iFlight Nazgul5 V2 | v0.16 | (3s for editting settings on computer, no flight done) 4s, 5s, 6s | (FPV begginer) 48kHz default settings. Motors don't get hot with a "cinematic"/cruising flight(I was only testing my new antenna combo) |
 | iFlight Nazgul V2 | v0.14 | 6S | 48 kHz, DShot 600, 8kHz PID loop, Customized PID tuning, very spicy filter settings - no issues at all. Works pretty fine, smooth and cold motors
+| Darwin Babyape Pro| v0.16 | 3S | 48kHz, Bi-directional Dshot600|
 
 
 | AIO | Bluejay Version | Cells | Notes |
@@ -60,4 +61,4 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | SPEDIX ES30 HV 30A | v0.14 | 6S | Single ESC |
 | Flightone Bolt V1 | v0.14 | 4S | bidir ds600, 48khz. Had to flash blheli_s first - configurator wouldn't pick up ESCs. Desync on 6S, investigating |
 | HakRC 10x4A| v0.14 | 1S | Running on K110 helicopter on Rotorflight firmware, 48k on 10000KV 1106 main motor, 96k on 19000KV 0806 tail motor|
-| Darwin Babyape Pro| v0.16 | 3S | 48kHz, Bi-directional Dshot600|
+
