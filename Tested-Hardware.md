@@ -11,7 +11,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Flywoo Firefly 1S Nano Baby | v0.16 | 1S | O-H-5 ESC, 96 PWM Frequency, min start power had to be increased to get motors spinning, also see Flywoo GOKU Versatile F4 5-IN-1 below |
 | HappyModel Mobula6 | v0.14 | 1s | |
 | HappyModel Mobula6 ELRS| v0.14 | 1s | |
-| HappyModel Mobula7 ELRS| v0.16 | 1s | 96 PWM Frequency; Set Min/Max start power to maximum amounts for all motors to spin |
+| HappyModel Mobula7 ELRS| v0.16 | 1s | (Beginner) 96 PWM Frequency; Set Min/Max start power to maximum amounts for all motors to spin |
 | NewBeeDrone AcroBee BLV3 | v0.14 - v0.16 | 1s | 48khz + DSHOT600. |
 | iFlight Protek35 | v0.14 | 4s |48kHz + DSHOT600 + 8kHz Gyro + 8kHz PID loop |
 | iFlight Nazgul5 V2 | v0.14 | 5s, 6s | (FPV begginer) only used the default settings. Not much of a difference, only feel smoother to me |
