@@ -18,7 +18,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | iFlight Nazgul5 V2 | v0.14 | 5s, 6s | (FPV begginer) only used the default settings. Not much of a difference, only feel smoother to me |
 | iFlight Nazgul5 V2 | v0.16 | (3s for editting settings on computer, no flight done) 4s, 5s, 6s | (FPV begginer) 48kHz default settings. Motors don't get hot with a "cinematic"/cruising flight(I was only testing my new antenna combo) |
 | iFlight Nazgul V2 | v0.14 | 6S | 48 kHz, DShot 600, 8kHz PID loop, Customized PID tuning, very spicy filter settings - no issues at all. Works pretty fine, smooth and cold motors
-| Darwin Babyape Pro| v0.16 | 3S | 48kHz, Bi-directional Dshot600|
+| Darwin Babyape Pro| v0.16 | 3S | 48kHz, Bi-directional Dshot600(BF 4.2)  Dshot300(BF 4.3)|
 
 
 | AIO | Bluejay Version | Cells | Notes |
