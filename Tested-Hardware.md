@@ -7,7 +7,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Eachine Tyro79 | v0.14 | 3S | |
 | Emax TinyhawkS/2| v0.14 | 1S-2S | |
 | Emax Tinyhawk II Freestyle | v0.14 | 2S | 48kHz + DSHOT300 + 4kHz Gyro + 4kHz PID Loop|
-| Emax Tinyhawk III | v0.16 | 1S | 96kHz + DSHOT300|
+| Emax Tinyhawk III | v0.16 | 1S | 48/96kHz + DSHOT300|
 | Flywoo Explorer LR4(Analog)| v0.14 | 4S | Problems with DSHOT150, DSHOT300 works |
 | Flywoo Firefly 1S Nano Baby | v0.16 | 1S | O-H-5 ESC, 96 PWM Frequency, min start power had to be increased to get motors spinning, also see Flywoo GOKU Versatile F4 5-IN-1 below |
 | HappyModel Mobula6 | v0.14 | 1s | |
