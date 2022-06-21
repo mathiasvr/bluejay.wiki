@@ -7,7 +7,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Eachine Tyro79 | v0.14 | 3S | |
 | Emax TinyhawkS/2| v0.14 | 1S-2S | |
 | Emax Tinyhawk II Freestyle | v0.14 | 2S | 48kHz + DSHOT300 + 4kHz Gyro + 4kHz PID Loop|
-| Emax Tinyhawk III | v0.16 | 1S | 48/96kHz + DSHOT300|
+| Emax Tinyhawk III | v0.16 | 1S | 48/96kHz + DSHOT300.  96 PWM seems smoother when in acro and flying aggressively|
 | Flywoo Explorer LR4(Analog)| v0.14 | 4S | Problems with DSHOT150, DSHOT300 works |
 | Flywoo Firefly 1S Nano Baby | v0.16 | 1S | O-H-5 ESC, 96 PWM Frequency, min start power had to be increased to get motors spinning, also see Flywoo GOKU Versatile F4 5-IN-1 below |
 | HappyModel Mobula6 | v0.14 | 1s | |
@@ -16,7 +16,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | NewBeeDrone AcroBee BLV3 | v0.14 - v0.16 | 1s | 48khz + DSHOT600. |
 | iFlight Protek35 | v0.14 | 4s |48kHz + DSHOT600 + 8kHz Gyro + 8kHz PID loop |
 | iFlight Nazgul5 V2 | v0.14 | 5s, 6s | (FPV begginer) only used the default settings. Not much of a difference, only feel smoother to me |
-| iFlight Nazgul5 V2 | v0.16 | (3s for editting settings on computer, no flight done) 4s, 5s, 6s | (FPV begginer) 48kHz default settings. Motors don't get hot with a "cinematic"/cruising flight(I was only testing my new antenna combo) |
+| iFlight Nazgul5 V2 | v0.16 | (3s for editting settings on computer, no flight done) 4s, 5s, 6s | (FPV beginner) 48kHz default settings. Motors don't get hot with a "cinematic"/cruising flight(I was only testing my new antenna combo) |
 | iFlight Nazgul V2 | v0.14 | 6S | 48 kHz, DShot 600, 8kHz PID loop, Customized PID tuning, very spicy filter settings - no issues at all. Works pretty fine, smooth and cold motors
 | Darwin Babyape Pro| v0.16 | 3S | 48kHz, Bi-directional Dshot600(BF 4.2)  Dshot300(BF 4.3)|
 
