@@ -65,4 +65,4 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Flightone Bolt V1 | v0.14 | 4S | bidir ds600, 48khz. Had to flash blheli_s first - configurator wouldn't pick up ESCs. Desync on 6S, investigating |
 | HakRC 10x4A| v0.14 | 1S | Running on K110 helicopter on Rotorflight firmware, 48k on 10000KV 1106 main motor, 96k on 19000KV 0806 tail motor|
 | HGLRC Zeus 28A 4in1| v0.16 | 4S | F-H-40 bidir DS600 96k Eachine Shadow Fiend T1404 2750 KV motors. So far so good|
-| SpeedyBee F7 35A BLS Mini Stack| v0.16 | 4S
+| SpeedyBee 35A BLHeli_S Mini 4-in-1 | v0.16| 4S
