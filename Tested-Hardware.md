@@ -1,6 +1,6 @@
 This is a collection of all hardware that Bluejay was successfully tested on. Please feel free to add your hardware, the version of Bluejay you tested with and the cell count of your batteries.
 
-## RTF's
+## RTFs
 
 | RTF | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
