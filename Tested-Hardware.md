@@ -1,5 +1,7 @@
 This is a collection of all hardware that Bluejay was successfully tested on. Please feel free to add your hardware, the version of Bluejay you tested with and the cell count of your batteries.
 
+## RTF's
+
 | RTF | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
 | Eachine US65 Pro | v0.14 | 2S | |
@@ -20,6 +22,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | iFlight Nazgul V2 | v0.14 | 6S | 48 kHz, DShot 600, 8kHz PID loop, Customized PID tuning, very spicy filter settings - no issues at all. Works pretty fine, smooth and cold motors
 | Darwin Babyape Pro| v0.16 | 3S | 48kHz, Bi-directional Dshot600(BF 4.2)  Dshot300(BF 4.3)|
 
+## AIOs
 
 | AIO | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
@@ -45,6 +48,7 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | Flywoo GOKU 4-in-1 BS13A | v0.16 | 4S |
 | HGLRC Zeus5 AIO | v0.14 | 1-2S | Might need startup power increase on 48kHz with 1202.5 motors, but didn't test if that solves the occasional motor-hickups on start. |
 
+## ESCs
 
 | ESC | Bluejay Version | Cells | Notes |
 |-----|-----------------|-------|-------|
@@ -66,3 +70,5 @@ This is a collection of all hardware that Bluejay was successfully tested on. Pl
 | HakRC 10x4A| v0.14 | 1S | Running on K110 helicopter on Rotorflight firmware, 48k on 10000KV 1106 main motor, 96k on 19000KV 0806 tail motor|
 | HGLRC Zeus 28A 4in1| v0.16 | 4S | F-H-40 bidir DS600 96k Eachine Shadow Fiend T1404 2750 KV motors. So far so good|
 | SpeedyBee 35A BLHeli_S Mini 4-in-1 | v0.16| 4S
+
+## Motors
