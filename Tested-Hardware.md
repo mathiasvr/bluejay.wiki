@@ -1,3 +1,9 @@
+# DISCLAIMER - ABANDONED REPO
+This page has moved to the [new repository](https://github.com/bird-sanctuary/bluejay/wiki/Tested-Hardware).
+Please add information to the new repository since this one is abandoned.
+
+***
+
 This is a collection of all hardware that Bluejay was successfully tested on. Please feel free to add your hardware, the version of Bluejay you tested with and the cell count of your batteries.
 
 ## RTFs
