@@ -1,3 +1,9 @@
+# DISCLAIMER - ABANDONED REPO
+This page has moved to the [new repository](https://github.com/bird-sanctuary/bluejay/wiki).
+Please add information to the new repository since this one is abandoned.
+
+***
+
 ## Welcome to the Bluejay wiki!
 
 Bluejay runs on ESCs based on the [EFM8 Busy Bee](https://www.silabs.com/mcu/8-bit/efm8-busy-bee), most notably as an upgrade to the [BLHeli_S](https://github.com/bitdump/BLHeli) firmware.
