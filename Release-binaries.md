@@ -1,3 +1,9 @@
+# DISCLAIMER - ABANDONED REPO
+This page has moved to the [new repository](https://github.com/bird-sanctuary/bluejay/wiki/Release-binaries).
+Please add information to the new repository since this one is abandoned.
+
+***
+
 All release binaries (hex files) can be found in the [releases](https://github.com/mathiasvr/bluejay/releases) section.
 
 Release files use a naming convention similar to BLHeli: `{T}_{M}_{D}_{P}_{V}.hex`.
