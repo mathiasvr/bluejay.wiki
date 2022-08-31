@@ -1,3 +1,9 @@
+# DISCLAIMER - ABANDONED REPO
+This page has moved to the [new repository](https://github.com/bird-sanctuary/bluejay/wiki/Building-from-source).
+Please add information to the new repository since this one is abandoned.
+
+***
+
 The Bluejay source code is turned into a firmware binary using the [Keil A51 assembler](https://www.keil.com/support/man/docs/a51/).
 
 ### Obtaining the toolchain
