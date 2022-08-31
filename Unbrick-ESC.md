@@ -1,3 +1,10 @@
+# DISCLAIMER - ABANDONED REPO
+This page has moved to the [new repository](https://github.com/bird-sanctuary/bluejay/wiki/Unbrick-ESC).
+Please add information to the new repository since this one is abandoned.
+
+***
+
+
 In case of bricked ESCs, you can flash Bluejay/Blheli_S ESCs using the C2 protocol via. an Arduino, ESP32 or similar.
 
 Tldr; find the 2 programming pads of each Busybee MCU and flash it using one of the available tools
