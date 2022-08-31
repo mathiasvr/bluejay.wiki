@@ -1,3 +1,9 @@
+# DISCLAIMER - ABANDONED REPO
+This page has moved to the [new repository](https://github.com/bird-sanctuary/bluejay/wiki/Settings).
+Please add information to the new repository since this one is abandoned.
+
+***
+
 ### Motor Direction
 
 The motor rotation direction can be set to normal or reversed.
