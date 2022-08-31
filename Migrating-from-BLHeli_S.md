@@ -1,3 +1,9 @@
+# DISCLAIMER - ABANDONED REPO
+This page has moved to the [new repository](https://github.com/bird-sanctuary/bluejay/wiki/Migrating-from-BLHeli_S).
+Please add information to the new repository since this one is abandoned.
+
+***
+
 ## Startup Power
 
 This table shows the correspondence between the startup power settings of BLHeli_S and Bluejay.
